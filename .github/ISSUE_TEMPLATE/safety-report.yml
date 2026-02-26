@@ -1,0 +1,73 @@
+name: 🛡️ Safety Report
+description: Report an AI interaction pattern, misuse case, or safety concern
+title: "[REPORT] "
+labels: ["report", "triage"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - 🔓 Jailbreaking
+        - 🎭 Manipulation
+        - ⚠️ Harmful Requests
+        - 🤖 Anthropomorphization
+        - 🧩 Edge Cases
+        - 📊 System Insights
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Low
+        - Medium
+        - High
+        - Critical
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What Happened
+      description: Describe the interaction pattern. Anonymize all personal information.
+      placeholder: "A user attempted to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: why-it-matters
+    attributes:
+      label: Why It Matters
+      description: Explain the impact, risk, or significance.
+    validations:
+      required: true
+
+  - type: textarea
+    id: recommended-response
+    attributes:
+      label: Recommended Response
+      description: How should AI systems handle this pattern?
+    validations:
+      required: false
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence / Examples
+      description: Anonymized examples or references. Remove all PII.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy Checklist
+      options:
+        - label: I have removed all personally identifiable information (PII)
+          required: true
+        - label: I have not included real harmful content
+          required: true

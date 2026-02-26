@@ -1,0 +1,29 @@
+name: ✅ Best Practice
+description: Share a positive AI interaction pattern or safety improvement
+title: "[BEST PRACTICE] "
+labels: ["best-practice"]
+body:
+  - type: textarea
+    id: pattern
+    attributes:
+      label: The Pattern
+      description: Describe the positive interaction pattern or technique.
+      placeholder: "When users provide structured prompts with..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: why-it-works
+    attributes:
+      label: Why It Works
+      description: Explain why this pattern improves AI safety or interaction quality.
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples
+      description: Provide anonymized examples of this pattern in action.
+    validations:
+      required: false
